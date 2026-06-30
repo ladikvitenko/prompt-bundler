@@ -1,0 +1,14 @@
+{
+  "name": "prompt-bundler",
+  "version": "0.1.0",
+  "description": "Resolve prompt template includes into one flattened markdown file.",
+  "type": "module",
+  "bin": {
+    "pbundle": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "author": "ladikvitenko",
+  "license": "MIT"
+}
